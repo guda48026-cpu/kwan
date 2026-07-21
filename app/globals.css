@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans:
+    ui-sans-serif, "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  /* KWAN brand palette */
+  --color-kwan-navy: #0b1e45;
+  --color-kwan-navy-light: #142a5c;
+  --color-kwan-navy-dark: #071026;
+  --color-kwan-ink: #060f24;
+  --color-kwan-yellow: #ffc72c;
+  --color-kwan-yellow-dark: #e6a800;
+  --color-kwan-blue: #2563eb;
+
+  --color-chip-blue: #dbeafe;
+  --color-chip-blue-fg: #2563eb;
+  --color-chip-green: #dcfce7;
+  --color-chip-green-fg: #16a34a;
+  --color-chip-purple: #ede9fe;
+  --color-chip-purple-fg: #7c3aed;
+  --color-chip-orange: #ffedd5;
+  --color-chip-orange-fg: #ea580c;
+  --color-chip-red: #fee2e2;
+  --color-chip-red-fg: #dc2626;
+
+  --shadow-soft: 0 10px 40px -12px rgb(11 30 69 / 0.18);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f7f8fb;
+  color: var(--color-kwan-ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.focus-ring {
+  outline: none;
+}
+.focus-ring:focus-visible {
+  outline: 2px solid var(--color-kwan-yellow);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
